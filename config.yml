@@ -11,7 +11,9 @@ env:
   TF_IN_AUTOMATION: "true"
   LANG: C.UTF-8
 
-before_build_commands: []
+before_build_commands:
+  ## removal of default user 'ubuntu'
+  - chmod +x bin/removal_default_user
 
 custom_repos: []
 
@@ -24,6 +26,7 @@ packages:
   - openssh-client
 
 extra_commands:
+  - ./tmp/removal_default_user
   - curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
   - apt-get install -y nodejs
   - >
@@ -40,7 +43,9 @@ extra_commands:
         @semantic-release/git
   - semantic-release --version
 
-copy: []
+copy:
+  - source: bin/removal_default_user
+    destination: /tmp/removal_default_user
 
 user:
   name: nonroot
