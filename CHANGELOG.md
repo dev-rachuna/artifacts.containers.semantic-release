@@ -1,3 +1,11 @@
+# CHANGELOG
+
+## [1.2.1](https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release/compare/1.2.0...1.2.1) (2026-06-15)
+
+### 🐛 Bug Fixes 🐛
+
+* Patch management 2026-06-15 ([239679e](https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release/commit/239679e0b8dd736140b6e7e91ea1d415ac5b2820))
+
 ## [1.2.0](https://gitlab.com/dev.rachuna/artifacts/containers/semantic-release/compare/1.1.0...1.2.0) (2026-06-05)
 
 ### ✨ Features ✨
